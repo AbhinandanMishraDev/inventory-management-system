@@ -1,0 +1,58 @@
+Hello Abhinandan,
+
+I own a small store and currently I manage all products manually using notebooks.
+
+This creates several problems:
+
+* I do not know the exact stock available at any time.
+* Finding a product takes too much time.
+* Sometimes products go out of stock without my knowledge.
+* Updating product information is difficult.
+* Managing inventory manually is becoming inefficient as my store grows.
+
+I need software that can help me manage my inventory.
+
+The software should allow me to:
+
+* Add new products.
+* Remove products.
+* Update product details.
+* Search products.
+* View all products.
+
+Each product should contain:
+
+* Product ID
+* Product Name
+* Category
+* Price
+* Quantity Available
+
+The system should also help me manage stock.
+
+I should be able to:
+
+* Increase stock when new inventory arrives.
+* Decrease stock when products are sold.
+* Check current stock levels.
+
+Additionally, I want reports that show:
+
+* Total number of products.
+* Products with low stock.
+* Products that are out of stock.
+
+Business Rules:
+
+* Product ID must be unique.
+* Quantity cannot be negative.
+* Price cannot be negative.
+* Duplicate products should not be allowed.
+
+The data must be stored permanently so that it remains available even after the application is closed.
+
+Please design and develop this software for me.
+
+Regards,
+
+Store Owner

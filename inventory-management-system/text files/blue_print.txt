@@ -1,0 +1,44 @@
+project type - database-centric
+
+Classes
+
+1. InventoryManager
+
+Attributes:
+- database
+
+Methods:
+- add_product()
+- remove_product()
+- update_product()
+- search_product()
+- view_products()
+- increase_stock()
+- decrease_stock()
+- generate_report()
+
+
+2. Product
+
+Attributes:
+- product_id
+- product_name
+- category
+- price
+- quantity_available
+
+Methods:
+- increase_quantity()
+- decrease_quantity()
+
+
+3. Database
+
+Attributes:
+- connection
+- cursor
+
+Methods:
+- connect()
+- commit()
+- close()
